@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ritesh.newblogapp">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ritesh"
+        android:label="Blog App"
+        android:roundIcon="@drawable/ritesh"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NewblogApp">
+
+        <!-- Login first (make this the launcher) -->
+        <activity android:name=".RegisterActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Registration -->
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".HomeActivity" />
+
+        <!-- Add Post -->
+        <activity android:name=".AddPostActivity" />
+
+        <!-- View Posts -->
+        <activity android:name=".ViewPostsActivity" />
+
+        <!-- MainActivity is now a regular activity -->
+
+    </application>
+
+</manifest>

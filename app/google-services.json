@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "555173495521",
+    "firebase_url": "https://newblogapp-a8578-default-rtdb.firebaseio.com",
+    "project_id": "newblogapp-a8578",
+    "storage_bucket": "newblogapp-a8578.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555173495521:android:0ec65cbfba53de18702da0",
+        "android_client_info": {
+          "package_name": "com.ritesh.newblogapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVN8gaPJ3CYipUxj5Bk1qjqGoLL1t5BsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
